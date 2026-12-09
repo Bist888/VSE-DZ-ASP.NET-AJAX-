@@ -1,0 +1,13 @@
+@model List<string>
+<div class="container mt-4">
+    <h3>Загрузка и выгрузка файлов</h3>
+    <form asp-action="Upload" method="post" enctype="multipart/form-data" class="mb-4">
+        <input type="file" name="file" required /> <button type="submit" class="btn btn-primary btn-sm">Загрузить</button>
+    </form>
+    <h4>Файлы:</h4>
+    <ul>
+        @foreach(var f in Model) {
+            <li>@f <a asp-action="Download" asp-route-fileName="@f">[Скачать]</a></li>
+        }
+    </ul>
+</div>

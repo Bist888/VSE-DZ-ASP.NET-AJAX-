@@ -1,0 +1,754 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\api\\controllers\\ordersapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:api\\controllers\\ordersapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\orders\\cancleorder\\cancleorderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\orders\\cancleorder\\cancleorderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\orders\\getorder\\getorderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\orders\\getorder\\getorderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\webapplication3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:webapplication3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\entity-config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\entity-config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\orders\\cancleorder\\cancleordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\orders\\cancleorder\\cancleordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\orders\\createorder\\create orderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\orders\\createorder\\create orderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\orders\\getorder\\getordequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\orders\\getorder\\getordequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\domain\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:domain\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\extensions\\mvcresultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\extensions\\mvcresultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\models\\createorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\models\\createorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\jsonmodelconfigurator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\jsonmodelconfigurator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\infrastructure\\entityconfigroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:infrastructure\\entityconfigroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\webapplication3.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:webapplication3.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\domain\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:domain\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\orders\\createorder\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\orders\\createorder\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\common\\abstractions\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\common\\abstractions\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\common\\abstractions\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\common\\abstractions\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\common\\abstractions\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\common\\abstractions\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\common\\abstractions\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\common\\abstractions\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\domain\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:domain\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\api\\extensions\\apiresultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:api\\extensions\\apiresultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\orders\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\orders\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\api\\contracts\\ordercontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:api\\contracts\\ordercontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\models\\orderdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\models\\orderdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|c:\\users\\local\\downloads\\userest\\webapplication3\\web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B687B76-D373-4791-BB7F-BE4BDD6F3E58}|WebApplication3.csproj|solutionrelative:web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CancleOrderUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CancleOrder\\CancleOrderUseCase.cs",
+              "RelativeDocumentMoniker": "Application\\Orders\\CancleOrder\\CancleOrderUseCase.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CancleOrder\\CancleOrderUseCase.cs",
+              "RelativeToolTip": "Application\\Orders\\CancleOrder\\CancleOrderUseCase.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:01:57.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebApplication3.csproj",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\WebApplication3.csproj",
+              "RelativeDocumentMoniker": "WebApplication3.csproj",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\WebApplication3.csproj",
+              "RelativeToolTip": "WebApplication3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-21T06:05:33.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAB4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:09:38.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "entity-config.json",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\entity-config.json",
+              "RelativeDocumentMoniker": "Infrastructure\\entity-config.json",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\entity-config.json",
+              "RelativeToolTip": "Infrastructure\\entity-config.json",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-23T07:35:05.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersApiController.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Api\\Controllers\\OrdersApiController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\OrdersApiController.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Api\\Controllers\\OrdersApiController.cs",
+              "RelativeToolTip": "Api\\Controllers\\OrdersApiController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAnwEkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:06:30.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetOrderUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\GetOrder\\GetOrderUseCase.cs",
+              "RelativeDocumentMoniker": "Application\\Orders\\GetOrder\\GetOrderUseCase.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\GetOrder\\GetOrderUseCase.cs",
+              "RelativeToolTip": "Application\\Orders\\GetOrder\\GetOrderUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T05:59:46.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:22:16.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CancleOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CancleOrder\\CancleOrderCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Orders\\CancleOrder\\CancleOrderCommand.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CancleOrder\\CancleOrderCommand.cs",
+              "RelativeToolTip": "Application\\Orders\\CancleOrder\\CancleOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:01:28.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create orderUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CreateOrder\\Create orderUseCase.cs",
+              "RelativeDocumentMoniker": "Application\\Orders\\CreateOrder\\Create orderUseCase.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CreateOrder\\Create orderUseCase.cs",
+              "RelativeToolTip": "Application\\Orders\\CreateOrder\\Create orderUseCase.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T05:57:55.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetOrdeQuery.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\GetOrder\\GetOrdeQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Orders\\GetOrder\\GetOrdeQuery.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\GetOrder\\GetOrdeQuery.cs",
+              "RelativeToolTip": "Application\\Orders\\GetOrder\\GetOrdeQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T05:59:08.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\Order.cs",
+              "RelativeDocumentMoniker": "Domain\\Order.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\Order.cs",
+              "RelativeToolTip": "Domain\\Order.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvwEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T05:55:13.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T08:00:57.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBsAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T06:08:38.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T08:01:07.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateOrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Models\\CreateOrderViewModel.cs",
+              "RelativeDocumentMoniker": "Web\\Models\\CreateOrderViewModel.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Models\\CreateOrderViewModel.cs",
+              "RelativeToolTip": "Web\\Models\\CreateOrderViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:21:57.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Web\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Web\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:58:40.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T06:26:31.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MvcResultExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Extensions\\MvcResultExtensions.cs",
+              "RelativeDocumentMoniker": "Web\\Extensions\\MvcResultExtensions.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Extensions\\MvcResultExtensions.cs",
+              "RelativeToolTip": "Web\\Extensions\\MvcResultExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:03:47.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:48:49.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:49:08.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:49:25.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-23T07:41:45.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "JsonModelConfigurator.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\JsonModelConfigurator.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\JsonModelConfigurator.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\JsonModelConfigurator.cs",
+              "RelativeToolTip": "Infrastructure\\JsonModelConfigurator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:24:57.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EntityConfigRoot.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\EntityConfigRoot.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\EntityConfigRoot.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Infrastructure\\EntityConfigRoot.cs",
+              "RelativeToolTip": "Infrastructure\\EntityConfigRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:23:09.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-21T06:09:59.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-23T07:28:16.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WebApplication3",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\WebApplication3.csproj",
+              "RelativeDocumentMoniker": "WebApplication3.csproj",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\WebApplication3.csproj",
+              "RelativeToolTip": "WebApplication3.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-21T06:09:49.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Abstractions\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\IOrderRepository.cs",
+              "RelativeToolTip": "Application\\Common\\Abstractions\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:08:04.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "RelativeToolTip": "Application\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T05:57:15.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Domain\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\OrderItem.cs",
+              "RelativeToolTip": "Domain\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:01:59.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Abstractions\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\IProductRepository.cs",
+              "RelativeToolTip": "Application\\Common\\Abstractions\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:07:43.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Abstractions\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\IUnitOfWork.cs",
+              "RelativeToolTip": "Application\\Common\\Abstractions\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:08:33.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Abstractions\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Abstractions\\ICustomerRepository.cs",
+              "RelativeToolTip": "Application\\Common\\Abstractions\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:06:24.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Product.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\Product.cs",
+              "RelativeToolTip": "Domain\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:02:26.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\Customer.cs",
+              "RelativeDocumentMoniker": "Domain\\Customer.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Domain\\Customer.cs",
+              "RelativeToolTip": "Domain\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T07:02:37.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Result.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Application\\Common\\Result.cs",
+              "RelativeToolTip": "Application\\Common\\Result.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T05:56:10.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ApiResultExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Api\\Extensions\\ApiResultExtensions.cs",
+              "RelativeDocumentMoniker": "Api\\Extensions\\ApiResultExtensions.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Api\\Extensions\\ApiResultExtensions.cs",
+              "RelativeToolTip": "Api\\Extensions\\ApiResultExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:05:03.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Orders\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Orders\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Orders\\Detail.cshtml",
+              "RelativeToolTip": "Web\\Views\\Orders\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T06:28:20.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OrderContracts.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Api\\Contracts\\OrderContracts.cs",
+              "RelativeDocumentMoniker": "Api\\Contracts\\OrderContracts.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Api\\Contracts\\OrderContracts.cs",
+              "RelativeToolTip": "Api\\Contracts\\OrderContracts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:02:58.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Models\\OrderDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "Web\\Models\\OrderDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Models\\OrderDetailsViewModel.cs",
+              "RelativeToolTip": "Web\\Models\\OrderDetailsViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:33:55.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T06:26:53.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "Web\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T06:20:51.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\local\\Downloads\\userest\\WebApplication3\\Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T06:25:13.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+ПОЛНЫЙ РЕЕСТР ВСЕХ 18 ДОМАШНИХ ЗАДАНИЙ И МАТЕРИАЛОВ:
+
+01. 01_Znakomstvo_Pustoy_Proekt              -> "Знакомство (3).txt" (Базовый пустой проект ASP.NET Core)
+02. 02_Znakomstvo_HTML_Elementy              -> "Знакомство (4).txt" (Добавление HTML элементов и разметки)
+03. 03_Zayavka_Anketa_Confirmation           -> "ЗАдание (2).txt" (Форма анкеты + экран успешного подтверждения)
+04. 04_ASP_Middleware_Lifecycle              -> "ASp midalware.txt" (Форма, кастомный Middleware, логирование стадий)
+05. 05_Granitsy_Katalog_i_Kartochka_Tovara   -> "Границы.txt" (Каталог товаров + отдельная карточка одного товара)
+06. 06_API_Planirovshik_v1_v2_Swagger        -> "Api.txt" (Планировщик задач v1 и v2 с 2 новыми полями + Swagger)
+07. 07_Mvcpr_Files_Upload_Download           -> "Задание доделать.txt" (Mvcpr: IFormFile загрузка, скачивание)
+08. 08_Tests_S_Pary_i_Skrinshoty             -> "Задание вам.txt" (Unit-тесты и готовый скриншот успешного прохождения)
+09. 09_OpenApi_Specification                 -> "openapi (1).md" (Полная спецификация контракта OpenAPI)
+10. 10_TZ9_Users_REST_Endpoints              -> "тз (9).txt" (CRUD REST API для сущности Users)
+11. 11_Authentication_Cookies_JWT_BFF        -> "аунтифекация.md" (Аутентификация: Cookies, JWT, BFF паттерн)
+12. 12_SQL_ETag_Optimistic_Concurrency       -> "sql_etag.md" (N+1 оптимизация, ETag, If-None-Match)
+13. 13_Thin_Endpoint_and_System_Threading_Channels -> "тонкий, chanel.md" (Тонкие эндпоинты, System.Threading.Channels)
+14. 14_Fetch_AbortController_CancellationTokens   -> "fetch, abortcontroller.md" (Отмена HTTP запросов, CancellationToken)
+15. 15_Polly_Resilience_Idempotency_Microservices -> "3 темы.md" (Polly Retry/Circuit Breaker, Idempotency-Key)
+16. 16_Konspekt_Kod_S_Pary                   -> "конспект код с пары.docx" (Полный конспект и код с занятий)
+17. 17_Tonkiy_Endpoint_i_REST                -> "тонкий endpoint и rest.docx" (Архитектура тонких эндпоинтов и REST)
+18. 18_Result_Pattern_Error_Handling         -> Result Pattern для безопасной обработки ошибок вместо исключений
